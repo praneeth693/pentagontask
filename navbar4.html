@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Max Fashion Navbar</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------------- TOP BLACK BAR ---------------- */
+#topbar{
+    height:40px;
+    background-color:#000;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    font-size:14px;
+}
+
+#topbar .left span,
+#topbar .right span{
+    margin-right:25px;
+    cursor:pointer;
+}
+
+/* ---------------- MAIN NAVBAR ---------------- */
+#mainnav{
+    height:85px;
+    background:#f3f3f3;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+}
+
+/* Logo */
+#logo img{
+    height:50px;
+}
+
+/* Search Bar */
+#search{
+    width:45%;
+}
+
+#search input{
+    width:100%;
+    padding:12px 18px;
+    border-radius:6px;
+    border:none;
+    background:#e6e6e6;
+    font-size:15px;
+    outline:none;
+}
+
+/* Icons Section */
+#icons{
+    display:flex;
+    gap:35px;
+    text-align:center;
+    cursor:pointer;
+}
+
+.icon{
+    font-size:22px;
+}
+
+.icon small{
+    display:block;
+    font-size:12px;
+    margin-top:5px;
+}
+</style>
+</head>
+
+<body>
+
+<nav id="topbar">
+    <div class="left">
+        <span> Free Shipping</span>
+        <span>Return To Store</span>
+        <span> Online Gift Card</span>
+    </div>
+
+    <div class="right">
+        <span> Delivering To</span>
+        <span>Download Our Apps</span>
+        <span>Store Locator</span>
+        <span>Help</span>
+    </div>
+</nav>
+
+
+<nav id="mainnav">
+
+    
+    <div id="logo">
+        <img src="data:image/jpeg;base64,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" alt="Max Logo">
+    </div>
+
+  
+    <div id="search">
+        <input type="text" placeholder="What are you looking for?">
+    </div>
+
+  
+    <div id="icons">
+        <div class="icon">
+            ♡
+            <small>Favourites</small>
+        </div>
+
+        <div class="icon">
+            🛍
+            <small>Basket</small>
+        </div>
+
+        <div class="icon">
+            ⋮
+            <small>More</small>
+        </div>
+    </div>
+
+</nav>
+
+</body>
+</html>
